@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Каталог товаров - Houzzy</title>
+</head>
+
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header__content">
+      <a class="header__logo-link" href="#" aria-label="Ссылка на главную страницу">
+        <svg class="header__logo-icon" width="110" height="40" aria-hidden="true">
+          <use xlink:href="images/sprite.svg#logo-houzzy"></use>
+        </svg>
+      </a>
+      <nav class="main-nav">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Каталог</a>
+          </li>
+          <li class="main-nav__item"
+          ><a class="main-nav__link" href="#">Акции</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Отзывы</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Доставка</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Оплата</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">События</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__user-list">
+        <a class="header__user-link" href="#" aria-label="Ссылка на поиск">
+          <svg class="header__user-icon" width="24" height="24" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-search"></use>
+          </svg>
+        </a>
+        <a class="header__user-link" href="#" aria-label="Ссылка на Избранное">
+          <svg class="header__user-icon" width="24" height="24" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-heart"></use>
+          </svg>
+        </a>
+        <a class="header__user-link" href="#" aria-label="Ссылка на Корзину">
+          <svg class="header__user-icon" width="24" height="24" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-bag"></use>
+          </svg>
+        </a>
+        <a class="header__user-link" href="tel:88000000000" aria-label="Ссылка на телефон">
+          <svg class="header__user-icon" width="24" height="24" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-phone"></use>
+          </svg>
+        </a>
+      </div>
+      <button class="header__burger" type="button" aria-label="Кнопка открытия мобильного меню">
+        <svg class="header__burger-icon" width="32" height="32" aria-hidden="true">
+          <use xlink:href="images/sprite.svg#icon-burger"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="breadcrumbs">
+    <div class="container">
+      <ul class="breadcrumbs__list">
+        <li class="breadcrumbs__item">
+          <a class="breadcrumbs__link" href="#">Главная</a>
+        </li>
+        <li class="breadcrumbs__item">
+          <a class="breadcrumbs__link" href="#">Каталог</a>
+        </li>
+        <li class="breadcrumbs__item">
+          <a class="breadcrumbs__link" href="#">Мягкая мебель</a>
+        </li>
+        <li class="breadcrumbs__item">
+          <span class="breadcrumbs__link breadcrumbs__link--active">Кресла</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <section class="catalog">
+    <div class="container">
+      <div class="catalog__top">
+        <h1 class="catalog__title">Кресла</h1>
+        <div class="catalog__filter">
+          <ul class="catalog__choice-list">
+            <li class="catalog__choice-item">
+              <button class="catalog__choice-button btn btn--oval" type="button">Кресла в мягкой обивке</button>
+            </li>
+            <li class="catalog__choice-item">
+              <button class="catalog__choice-button btn btn--oval" type="button">Дизайнерские кресла</button>
+            </li>
+            <li class="catalog__choice-item">
+              <button class="catalog__choice-button btn btn--oval" type="button">Кресла без спинки</button>
+            </li>
+          </ul>
+          <ul class="catalog__sort-list">
+            <li class="catalog__sort-item">
+              <span class="catalog__sort-title">Сортировать:</span>
+            </li>
+            <li class="catalog__sort-item">
+              <button class="catalog__sort-button btn btn--active" type="button">Популярные</button>
+            </li>
+            <li class="catalog__sort-item">
+              <button class="catalog__sort-button btn" type="button">
+                <span>По возрастанию цены</span>
+                <svg width="16" height="16" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-arrow-up"></use>
+                </svg>
+              </button>
+            </li>
+            <li class="catalog__sort-item">
+              <button class="catalog__sort-button btn" type="button">
+                <span>По убыванию цены</span>
+                <svg width="16" height="16" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-arrow-down"></use>
+                </svg>
+              </button>
+            </li>
+          </ul>
+          <button class="catalog__filter-btn btn btn--filter" type="button" aria-label="Кнопка открытия фильтров">
+            <svg class="catalog__filter-icon" width="24" height="24" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-filter"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <ul class="catalog__card-list">
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-1.png" srcset="images/card-1@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <span class="product-card__sale">-20%</span>
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--fair-pink" type="button"
+                          aria-label="цвет fair-pink"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn  product-card__colors-btn--woodland"
+                          type="button" aria-label="цвет woodland"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--submarine" type="button"
+                          aria-label="цвет submarine"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло nort cozy</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">4 480 руб.</span>
+              <span class="product-card__price product-card__price--old">5 600 руб.</span>
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-2.png" srcset="images/card-2@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <span class="product-card__sale">-20%</span>
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn  product-card__colors-btn--woodland"
+                          type="button" aria-label="цвет woodland"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--sambuca" type="button"
+                          aria-label="цвет sambuca"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло pikont</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">5 360 руб.</span>
+              <span class="product-card__price product-card__price--old">7 600 руб.</span>
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-3.png" srcset="images/card-3@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <!--        <span class="product-card__sale">-20%</span>-->
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--fair-pink" type="button"
+                          aria-label="цвет fair-pink"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--sambuca" type="button"
+                          aria-label="цвет sambuca"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло heavy suite</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">9 200 руб.</span>
+              <!--              <span class="product-card__price product-card__price&#45;&#45;old">12 450 руб.</span>              -->
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-4.png" srcset="images/card-4@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <span class="product-card__sale">-20%</span>
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--fair-pink" type="button"
+                          aria-label="цвет fair-pink"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--equator" type="button"
+                          aria-label="цвет equator"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--sambuca" type="button"
+                          aria-label="цвет sambuca"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло sea breeze</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">3 360 руб.</span>
+              <span class="product-card__price product-card__price--old">4 200 руб.</span>
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-5.png" srcset="images/card-5@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <span class="product-card__sale">-20%</span>
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--woodland" type="button"
+                          aria-label="цвет woodland"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--sambuca" type="button"
+                          aria-label="цвет sambuca"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло mafiafamily</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">9 960 руб.</span>
+              <span class="product-card__price product-card__price--old">12 450 руб.</span>
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-6.png" srcset="images/card-6@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <!--            <span class="product-card__sale">-20%</span>-->
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--submarine" type="button"
+                          aria-label="цвет submarine"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--sambuca" type="button"
+                          aria-label="цвет sambuca"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло noilfo</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">7 860 руб.</span>
+              <!--              <span class="product-card__price product-card__price&#45;&#45;old">12 450 руб.</span>-->
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-7.png" srcset="images/card-7@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <!--            <span class="product-card__sale">-20%</span>-->
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--equator" type="button"
+                          aria-label="цвет equator"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--sambuca" type="button"
+                          aria-label="цвет sambuca"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло sunbot</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">3 880 руб.</span>
+              <!--              <span class="product-card__price product-card__price&#45;&#45;old">12 450 руб.</span>-->
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+        <li class="catalog__card-item product-card">
+          <a class="product-card__images" href="#" aria-label="Подробнее о товаре">
+            <picture class="product-card__picture">
+              <img src="./images/card-8.png" srcset="images/card-8@2x.png 2x" width="320" height="400"
+                   alt="Изображение товара">
+            </picture>
+            <span class="product-card__sale">-20%</span>
+          </a>
+          <div class="product-card__info">
+            <div class="product-card__info-top">
+              <button class="product-card__loan-btn" type="button" aria-label="купить в рассрочку">
+                <svg width="56" height="8" aria-hidden="true">
+                  <use xlink:href="./images/sprite.svg#icon-loan"></use>
+                </svg>
+              </button>
+              <ul class="product-card__colors">
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--submarine" type="button"
+                          aria-label="цвет submarine"></button>
+                </li>
+                <li class="product-card__colors-item">
+                  <button class="product-card__colors-btn product-card__colors-btn--equator" type="button"
+                          aria-label="цвет equator"></button>
+                </li>
+              </ul>
+            </div>
+            <div class="product-card__heading">
+              <span class="product-card__label">мягкая мебель</span>
+              <h2 class="product-card__title"><a href="#">Кресло dromsa</a></h2>
+            </div>
+            <div class="product-card__cost">
+              <span class="product-card__price">7 120 руб.</span>
+              <span class="product-card__price product-card__price--old">8 900 руб.</span>
+            </div>
+            <div class="product-card__buy">
+              <button class="btn btn--cart product-card__btn" type="button">Добавить в корзину</button>
+              <button class="btn btn--favorite product-card__btn-fv" aria-label="добавить в избранное" type="button">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use xlink:href="../images/sprite.svg#icon-heart"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="subscribe">
+    <div class="container">
+      <div class="subscribe__wrapper">
+        <p class="subscribe__offer">Подпишитесь на рассылку и получите <b>500 бонусных баллов</b> на первую покупку</p>
+        <form class="subscribe__form" method="post" action="#">
+          <div class="custom-input">
+            <input class="custom-input__field" type="email" id="user-mail" name="email" placeholder="E-mail">
+            <label class="custom-input__label" for="user-mail"></label>
+            <span class="custom-input__error">Поле заполнено некорректно</span>
+          </div>
+          <p class="subscribe__police">Подписываясь на рассылку, я соглашаюсь с условиями
+            <a class="subscribe__police-link">Политики конфиденциальности</a>
+          </p>
+          <button class="btn btn--subscribe subscribe__btn">Подписаться</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__content-block">
+      <div class="footer__nav-block">
+        <div class="footer__nav">
+          <p class="footer__title">Покупателям</p>
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Как сделать заказ</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Доставка</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Оплата</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Каталог</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Коллекции</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Отзывы </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__nav">
+          <p class="footer__title">О houzzy</p>
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">О компании</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Сотрудничество</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Вакансии</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">События</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Контакты</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Реквизиты</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__contacts">
+        <p class="footer__title">Контактная информация</p>
+        <div class="footer__address">
+          <span class="footer__text">г. Красноярск, ул. Декабристов 19а</span>
+          <a class="footer__link" href="tel:88000000000">8 (800) 000-00-00</a>
+        </div>
+        <ul class="social">
+          <li class="social__item">
+            <a class="social__link" href="#" aria-label="Ссылка на Whatsapp">
+              <svg class="social__link-icon" width="24" height="24" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-wa"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link" href="#" aria-label="Ссылка на Телеграм">
+              <svg class="social__link-icon" width="24" height="24" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-tg"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link" href="#" aria-label="Ссылка на ВК">
+              <svg class="social__link-icon" width="24" height="24" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-vk"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link" href="#" aria-label="Ссылка на YouTube">
+              <svg class="social__link-icon" width="24" height="24" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-yt"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__legal-block">
+      <div class="footer__legal-inner">
+        <a class="footer__legal-link" href="#">Пользовательское соглашение и&nbsp;условия</a>
+        <p class="footer__legal-text">&copy;&nbsp;Houzzy, 2024. Информация на&nbsp;сайте не&nbsp;является офертой и&nbsp;носит
+          информационный характер</p>
+        <a class="footer__legal-link" href="#">Обработка персональных данных</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

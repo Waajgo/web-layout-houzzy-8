@@ -1,0 +1,101 @@
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  color: $color-bokara-grey;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background-color: transparent;
+  $root: &;
+
+  &--active {
+    color: $color-cloudy;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $color-cloudy;
+    outline: none;
+  }
+
+  &--oval {
+    padding: 12px 16px;
+    background-color: $color-whisper;
+    border-radius: 60px;
+
+    &:hover,
+    &:focus-visible {
+      color: inherit;
+      background-color: $color-green-white;
+    }
+  }
+
+  &--filter {
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+    background-color: $color-green-white;
+    border-radius: 50%;
+    display: none;
+
+    @include vp-value (1185px) {
+      display: block;
+    }
+
+    //@include vp-tablet {
+    //  display: block;
+    //}
+
+    @include vp-mobile {
+      width: 40px;
+      height: 40px;
+      padding: 10px;
+
+      & svg {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    &:hover,
+    &:focus-visible {
+      background-color: $color-green-white-50;
+    }
+  }
+
+  &--cart {
+    padding: 14px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    border: 1px solid $color-swiss-coffee;
+
+    &:hover,
+    &:focus-visible {
+      background-color: $color-green-white;
+      color: $color-bokara-grey;
+    }
+
+    //@include vp-mobile {
+    //  font-size: 12px;
+    //  line-height: 16px;
+    //  padding: 16px;
+    //}
+  }
+
+  &--favorite {
+    height: 20px;
+    color: $color-bokara-grey;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-moon-mist;
+    }
+
+    @include vp-mobile {
+      display: none;
+    }
+  }
+}
